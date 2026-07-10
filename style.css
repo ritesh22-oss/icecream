@@ -1,0 +1,698 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    color:#fff;
+
+    background:linear-gradient(
+        135deg,
+        #ff6b9e 0%,
+        #d66efd 50%,
+        #9b8cff 100%
+    );
+
+    background-attachment:fixed;
+}
+
+/* =========================
+   SCREENS
+========================= */
+
+.screen{
+
+    position:absolute;
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:40px 20px;
+
+    text-align:center;
+
+    overflow-y:auto;
+}
+
+.screen.active{
+
+    display:flex;
+
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   INTRO
+========================= */
+
+#intro{
+    background:#050505;
+}
+
+.center-box{
+    max-width:900px;
+}
+
+/* =========================
+   TYPEWRITER
+========================= */
+
+.typewriter{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:2.3rem;
+
+    line-height:1.8;
+
+    white-space:pre-line;
+
+    max-width:850px;
+
+    margin:auto;
+
+    letter-spacing:.3px;
+
+    min-height:180px;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+
+.glass-card{
+
+    width:100%;
+    max-width:900px;
+
+    padding:55px 50px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:32px;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.18),
+    0 0 50px rgba(255,255,255,.08);
+
+}
+
+.proposal-card{
+    max-width:1000px;
+}
+
+.video-card{
+    max-width:1050px;
+    margin-top:40px;
+    margin-bottom:40px;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:3.5rem;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+    font-weight:700;
+}
+
+h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:2rem;
+
+    line-height:1.4;
+
+    margin-top:30px;
+
+    margin-bottom:20px;
+
+    font-weight:600;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+p{
+
+    
+
+        max-width:700px;
+    
+        margin:0 auto;
+    
+        line-height:1.65;
+    
+        font-size:1.05rem;
+    
+        font-weight:400;
+    
+        color:rgba(255,255,255,.96);
+    
+}
+
+.small-text{
+    margin-bottom:25px;
+}
+
+.proposal-text{
+    margin-top:20px;
+}
+
+.question{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:2.4rem;
+
+    line-height:1.5;
+
+    max-width:700px;
+
+    margin:40px auto 20px;
+}
+
+.video-description{
+    margin-bottom:30px;
+}
+
+.final-message{
+    margin-top:30px;
+}
+
+.funny-text{
+
+    min-height:40px;
+
+    margin-top:20px;
+
+    font-size:1rem;
+
+    font-weight:600;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+    margin-top:35px;
+}
+
+.primary-btn{
+
+    border:none;
+
+    padding:16px 38px;
+
+    border-radius:999px;
+
+    background:#ff4d8d;
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 25px rgba(255,77,141,.35);
+}
+
+.primary-btn:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.04);
+
+    box-shadow:
+    0 14px 30px rgba(255,77,141,.45);
+}
+
+.secondary-btn{
+
+    border:none;
+
+    padding:16px 38px;
+
+    border-radius:999px;
+
+    background:white;
+
+    color:#ff4d8d;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.secondary-btn:hover{
+    transform:scale(1.04);
+}
+
+.replay-btn{
+    margin-top:35px;
+}
+
+/* =========================
+   GIF
+========================= */
+
+.celebration-gif{
+
+    width:260px;
+
+    max-width:100%;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.2);
+}
+
+/* =========================
+   LOVE LETTER
+========================= */
+
+/* =========================
+   LOVE LETTER PREMIUM
+========================= */
+
+.love-letter{
+
+    display:none;
+
+    margin-top:35px;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:left;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,77,141,.55),
+        rgba(187,107,217,.55),
+        rgba(122,90,248,.55)
+    );
+
+    backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.25),
+        0 0 40px rgba(255,77,141,.15);
+
+    animation:letterFade .8s ease;
+}
+
+/* Floating hearts inside letter */
+
+.love-letter::before,
+.love-letter::after{
+
+    content:"❤";
+
+    position:absolute;
+
+    font-size:2rem;
+
+    color:rgba(255,255,255,.12);
+
+    animation:loveFloat 8s linear infinite;
+}
+
+.love-letter::before{
+
+    left:10%;
+    bottom:-40px;
+}
+
+.love-letter::after{
+
+    right:12%;
+    bottom:-60px;
+
+    animation-delay:4s;
+}
+
+.love-letter h2{
+
+    text-align:center;
+
+    color:white;
+
+    font-family:'Playfair Display',serif;
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+
+    text-shadow:
+        0 0 15px rgba(255,255,255,.25);
+}
+
+.love-letter p{
+
+   color:rgba(255,255,255,.95);
+    
+        max-width:none;
+    
+        line-height:1.75;
+    
+        font-size:1.02rem;
+    
+}
+/* =========================
+   VIDEO
+========================= */
+
+#videoPage{
+
+    align-items:flex-start;
+
+    padding-top:40px;
+
+    padding-bottom:80px;
+}
+
+.video-link-box{
+
+    margin:35px auto;
+
+    max-width:600px;
+
+    padding:35px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,.18);
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.video-link-box::before{
+
+    content:"❤";
+
+    position:absolute;
+
+    font-size:2.2rem;
+
+    color:rgba(255,255,255,.10);
+
+    left:15%;
+
+    bottom:-20px;
+
+    animation:loveFloat 8s linear infinite;
+}
+
+.video-link-box::after{
+
+    content:"❤";
+
+    position:absolute;
+
+    font-size:2rem;
+
+    color:rgba(255,255,255,.10);
+
+    right:18%;
+
+    bottom:-40px;
+
+    animation:loveFloat 9s linear infinite;
+
+    animation-delay:4s;
+}
+
+.video-icon{
+
+    font-size:4rem;
+
+    margin-bottom:15px;
+}
+
+.video-btn{
+
+    display:inline-block;
+
+    margin-top:22px;
+
+    padding:16px 38px;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    font-size:1rem;
+
+    color:white;
+
+    background:linear-gradient(
+        135deg,
+        #ff4d8d,
+        #d66efd
+    );
+
+    transition:.35s;
+
+    box-shadow:
+        0 10px 25px rgba(255,77,141,.35);
+}
+
+.video-btn:hover{
+
+    transform:
+        translateY(-4px)
+        scale(1.05);
+
+    box-shadow:
+        0 18px 35px rgba(255,77,141,.45);
+}
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.hearts-container{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+}
+
+.heart{
+
+    position:absolute;
+
+    color:white;
+
+    opacity:.75;
+
+    animation:floatHeart linear forwards;
+}
+
+@keyframes floatHeart{
+
+    0%{
+
+        transform:
+        translateY(100vh)
+        scale(.6);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:1;
+    }
+
+    100%{
+
+        transform:
+        translateY(-120px)
+        scale(1.4);
+
+        opacity:0;
+    }
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:rgba(255,255,255,.1);
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff6b9e;
+
+    border-radius:999px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .glass-card{
+        padding:32px 24px;
+    }
+
+    h1{
+        font-size:2.3rem;
+    }
+
+    h2{
+        font-size:1.5rem;
+    }
+
+    .question{
+        font-size:1.6rem;
+    }
+
+    p{
+        font-size:1rem;
+        line-height:1.9;
+    }
+
+    .typewriter{
+        font-size:1.4rem;
+        min-height:140px;
+    }
+
+    .primary-btn,
+    .secondary-btn{
+
+        width:100%;
+        max-width:280px;
+    }
+
+    .celebration-gif{
+        width:190px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.3rem;
+    }
+
+    .question{
+        font-size:1.35rem;
+    }
+
+    .typewriter{
+        font-size:1.15rem;
+        line-height:1.8;
+    }
+
+    .glass-card{
+        padding:24px 18px;
+    }
+}

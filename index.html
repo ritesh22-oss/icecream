@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Hearts -->
+    <div class="hearts-container"></div>
+
+    <!-- ========================= -->
+    <!-- PAGE 1 : INTRO -->
+    <!-- ========================= -->
+
+    <section class="screen active" id="intro">
+
+        <div class="center-box">
+
+            <div id="introText" class="typewriter"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PAGE 2 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="questionPage">
+
+        <div class="glass-card">
+
+            <h1>May I Ask You Something? ❤️</h1>
+
+            <p class="small-text">
+                Just one little question...
+            </p>
+
+            <button
+                class="primary-btn"
+                onclick="showPage('storyPage')">
+                YES 💖
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PAGE 3 -->
+    <!-- ========================= -->
+
+    <section class="screen" id="storyPage">
+
+        <div class="glass-card">
+
+            <div
+                id="storyText"
+                class="typewriter">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PROPOSAL PAGE -->
+    <!-- ========================= -->
+
+    <section class="screen" id="proposalPage">
+
+        <div class="glass-card proposal-card">
+
+            <h1>✨</h1>
+
+            <p class="proposal-text">
+
+                There are some people who make
+                ordinary days feel a little brighter.
+
+                <br><br>
+
+                Some conversations that stay in your mind
+                longer than they should.
+
+                <br><br>
+
+                Some moments that become memories before
+                you even realize it.
+
+                <br><br>
+
+                And there is something I've been wanting
+                to ask for quite a while...
+
+            </p>
+
+            <h2 class="question">
+
+                Would you let me take you on a date sometime? ❤️
+
+            </h2>
+
+            <div class="button-group">
+
+                <button
+                    class="primary-btn"
+                    onclick="acceptProposal()">
+
+                    YES ❤️
+
+                </button>
+
+                <button
+                    id="noBtn"
+                    class="secondary-btn">
+
+                    NO 😏
+
+                </button>
+
+            </div>
+
+            <div id="funnyText" class="funny-text"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- SUCCESS PAGE -->
+    <!-- ========================= -->
+
+    <section class="screen" id="successPage">
+
+        <div class="glass-card">
+
+            <img
+            id="celebrationGif"
+            src="https://media.tenor.com/5nSKlBlwdkIAAAAi/cat.gif"
+            alt="Happy"
+            class="celebration-gif">
+
+            <h1>YEPIIIIIII ❤️✨</h1>
+
+            <p>
+
+                I had a feeling you'd say yes.
+
+            </p>
+
+            <div class="button-group">
+
+                <button
+                    class="primary-btn"
+                    onclick="toggleLetter()">
+
+                    I Want To Say Something 💌
+
+                </button>
+
+                <button
+    class="primary-btn"
+    onclick="showPage('videoPage')">
+
+    SEE 👀
+
+</button>
+
+            </div>
+
+            <div id="loveLetter" class="love-letter">
+
+                <h2>For You ❤️</h2>
+
+                <p>
+
+                    Now that I can finally stop pretending
+                    this was just a random website...
+
+                    <br><br>
+
+                    I should probably admit something.
+
+                    <br><br>
+
+                    The reason I wanted this date isn't
+                    because I was bored.
+
+                    <br><br>
+
+                    It's because every time we talk,
+                    I end up wishing the conversation
+                    lasted a little longer.
+
+                    <br><br>
+
+                    And somewhere between all those moments,
+                    you became someone very special to me.
+
+                    <br><br>
+
+                    So... thank you for saying yes. ❤️
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FINAL VIDEO PAGE -->
+    <!-- ========================= -->
+<!-- ========================= -->
+<!-- FINAL PAGE -->
+<!-- ========================= -->
+
+<section class="screen" id="videoPage">
+
+    <div class="glass-card video-card">
+
+        <h1>One Last Thing... ❤️</h1>
+
+        <p class="video-description">
+
+            If you've made it this far...
+
+            <br><br>
+
+            Thank you for giving this little website a chance.
+
+            <br><br>
+
+            There is still one thing I wanted to say.
+
+            <br><br>
+
+            I recorded a small video just for you.
+
+        </p>
+
+        <div class="video-link-box">
+
+            <div class="video-icon">🎥</div>
+
+            <h2>A Little Message From Me</h2>
+
+            <p>
+
+                Tap the button below whenever you're ready.
+
+            </p>
+
+            <a
+                href="https://savedly.net/f/map3ctdp"
+                target="_blank"
+                class="video-btn">
+
+                Watch My Video ❤️
+
+            </a>
+
+        </div>
+
+        <div class="final-message">
+
+            <h2>❤️</h2>
+
+            <p>
+
+                This website may have reached its ending...
+
+                <br><br>
+
+                Hopefully our story is only getting started.
+
+            </p>
+
+        </div>
+
+        <button
+            class="primary-btn replay-btn"
+            onclick="restartJourney()">
+
+            Replay Journey 🔄
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+            
+
+    <script src="app.js"></script>
+
+</body>
+</html>
